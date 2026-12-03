@@ -1,0 +1,8 @@
+# Created at runtime. Never commit passwords, hashes, or visitor data.
+/data/
+admin-password.txt
+admin.hash
+salt.txt
+secret.key
+*.pyc
+__pycache__/
